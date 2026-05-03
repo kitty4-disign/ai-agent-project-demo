@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Builder Lab</title>
+  <meta name="description" content="一个面向最终答辩展示的 AI Agent 项目页面，用于清晰呈现项目价值、实现流程、交付成果与现场演示内容。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="texture" aria-hidden="true"></div>
+
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="#top">Agent Builder Lab</a>
+      <nav class="topnav" aria-label="页面导航">
+        <a href="#summary">答辩摘要</a>
+        <a href="#architecture">方案架构</a>
+        <a href="#demo">现场演示</a>
+        <a href="#results">结果交付</a>
+        <a href="#generator">文案生成</a>
+      </nav>
+    </header>
+
+    <section id="top" class="hero">
+      <div class="hero-copy-block">
+        <p class="eyebrow">Final Review Ready</p>
+        <h1>一个把模糊想法整理成可展示成果的 AI Agent 答辩展示页</h1>
+        <p class="hero-copy">
+          这个项目聚焦一个常见问题：很多人有项目方向，但很难在短时间内整理出能用于答辩、提交和 GitHub 展示的完整材料。
+          我用一个轻量的 AI Agent 演示页，把项目摘要、执行流程、成果文案和仓库建议整合成一套更适合最终展示的交付结构。
+        </p>
+
+        <div class="hero-badges" aria-label="项目标签">
+          <span class="info-chip">课程项目展示</span>
+          <span class="info-chip">AI Agent Workflow</span>
+          <span class="info-chip">静态前端实现</span>
+          <span class="info-chip">适合最终答辩</span>
+        </div>
+
+        <div class="hero-actions">
+          <a class="primary-btn" href="#demo">进入答辩演示</a>
+          <a class="ghost-btn" href="#generator">查看成果输出</a>
+        </div>
+
+        <div class="hero-stats">
+          <article class="stat-card">
+            <span class="stat-kicker">核心目标</span>
+            <strong>把“有想法”变成“能交付”</strong>
+            <p>让项目说明更完整，减少展示和提交时的信息损耗。</p>
+          </article>
+          <article class="stat-card">
+            <span class="stat-kicker">展示重点</span>
+            <strong>价值、流程、成果三线并行</strong>
+            <p>不仅介绍项目做了什么，也讲清楚为什么值得做、如何做成。</p>
+          </article>
+          <article class="stat-card">
+            <span class="stat-kicker">最终产出</span>
+            <strong>页面 + 文案 + GitHub 结构</strong>
+            <p>适合作为答辩页、README 基础稿和作品集入口。</p>
+          </article>
+        </div>
+      </div>
+
+      <aside class="hero-panel">
+        <div class="panel-head">
+          <span class="panel-dot"></span>
+          <span class="panel-dot"></span>
+          <span class="panel-dot"></span>
+        </div>
+
+        <div class="hero-preview">
+          <p class="preview-label">答辩快照</p>
+          <h2>项目结论先行</h2>
+          <p>
+            Agent Builder Lab 的价值在于把“不会表达”的项目内容，
+            转换成“可展示、可提交、可沉淀”的结构化成果。
+          </p>
+        </div>
+
+        <div class="snapshot-list">
+          <div class="snapshot-item">
+            <span>项目定位</span>
+            <strong>AI Agent 成果整理工具</strong>
+          </div>
+          <div class="snapshot-item">
+            <span>实现方式</span>
+            <strong>静态页面 + 交互式文案生成</strong>
+          </div>
+          <div class="snapshot-item">
+            <span>展示对象</span>
+            <strong>老师 / 评审 / 面试官</strong>
+          </div>
+          <div class="snapshot-item">
+            <span>交付形式</span>
+            <strong>答辩页 / README / GitHub</strong>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="summary" class="section-block">
+      <div class="section-head">
+        <p class="eyebrow">Defense Summary</p>
+        <h2>答辩摘要</h2>
+      </div>
+      <div class="summary-grid">
+        <article class="summary-card">
+          <span class="card-index">01</span>
+          <h3>项目要解决什么</h3>
+          <p>解决“项目本身有内容，但成果表达不完整、提交材料不成体系”的问题。</p>
+        </article>
+        <article class="summary-card">
+          <span class="card-index">02</span>
+          <h3>项目是怎么做的</h3>
+          <p>用阶段化 Agent 思路整理用户输入，生成结构化摘要、流程说明与交付建议。</p>
+        </article>
+        <article class="summary-card">
+          <span class="card-index">03</span>
+          <h3>最后交付了什么</h3>
+          <p>交付一个可展示页面、三类成果文案模板，以及面向 GitHub 的仓库内容建议。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-head">
+        <p class="eyebrow">Review Angles</p>
+        <h2>评审最容易看懂的三个角度</h2>
+      </div>
+      <div class="highlights-grid">
+        <article class="highlight-card">
+          <span class="card-index">价值</span>
+          <h3>为什么值得做</h3>
+          <p>很多项目不是做不出来，而是展示不出来。这个项目直接面向“成果包装”的最后一公里。</p>
+        </article>
+        <article class="highlight-card">
+          <span class="card-index">方法</span>
+          <h3>为什么这样设计</h3>
+          <p>用多阶段 Agent 视角来拆解需求、组织内容和审查输出，更适合生成完整的展示材料。</p>
+        </article>
+        <article class="highlight-card">
+          <span class="card-index">交付</span>
+          <h3>为什么适合答辩</h3>
+          <p>页面本身就是结果展示，同时保留了可复制文案和 GitHub 结构，方便继续沉淀成作品。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="architecture" class="section-block architecture-shell">
+      <div class="section-head">
+        <p class="eyebrow">Architecture</p>
+        <h2>方案架构与处理逻辑</h2>
+      </div>
+      <div class="architecture-grid">
+        <article class="arch-card">
+          <span class="arch-label">Input Layer</span>
+          <h3>用户输入</h3>
+          <p>收集项目想法、目标场景、受众对象与交付要求。</p>
+        </article>
+        <article class="arch-card">
+          <span class="arch-label">Planning Layer</span>
+          <h3>需求提炼</h3>
+          <p>识别问题、目标、约束和最终需要展示的成果边界。</p>
+        </article>
+        <article class="arch-card">
+          <span class="arch-label">Reasoning Layer</span>
+          <h3>结构生成</h3>
+          <p>围绕问题、方案、流程、价值生成可用于展示的主文案。</p>
+        </article>
+        <article class="arch-card">
+          <span class="arch-label">Review Layer</span>
+          <h3>结果润色</h3>
+          <p>补足表达缺口，确保内容清晰、完整且适合评审视角阅读。</p>
+        </article>
+        <article class="arch-card">
+          <span class="arch-label">Output Layer</span>
+          <h3>成果交付</h3>
+          <p>输出答辩页、提交文案、作品集说明和 GitHub 展示建议。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="mockup" class="section-block mockup-shell">
+      <div class="section-head">
+        <p class="eyebrow">System Mockup</p>
+        <h2>演示截图 / 系统界面 Mockup</h2>
+      </div>
+      <div class="mockup-grid">
+        <article class="mockup-copy">
+          <h3>把“概念页”变成“像产品”的关键一屏</h3>
+          <p>
+            这一块模拟了项目实际运行时的系统界面，让老师或评审能更直观地理解：
+            用户输入什么、Agent 如何处理、最终会生成怎样的成果内容。
+            即使当前项目仍然是静态演示版本，这个 mockup 也能帮助页面更接近最终提交成品。
+          </p>
+          <ul class="check-list">
+            <li>左侧展示输入信息与任务目标</li>
+            <li>中间展示 Agent 的阶段化处理流程</li>
+            <li>右侧展示最终可提交的成果摘要</li>
+            <li>顶部状态条模拟真实系统运行中的反馈</li>
+          </ul>
+        </article>
+
+        <article class="mockup-window" aria-label="系统界面示意图">
+          <div class="mockup-topbar">
+            <div class="mockup-dots">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="mockup-title">Agent Builder Console / Demo Preview</div>
+            <div class="mockup-status">Running</div>
+          </div>
+
+          <div class="mockup-canvas">
+            <section class="mockup-panel input-panel">
+              <p class="mockup-label">Input</p>
+              <h3>项目初始想法</h3>
+              <div class="mockup-note">
+                想做一个 AI Agent 小项目，帮助用户把项目灵感整理成答辩展示页和 GitHub 提交材料。
+              </div>
+              <div class="mockup-mini-list">
+                <span>目标：课程答辩展示</span>
+                <span>形式：静态网页</span>
+                <span>要求：可展示、可复制、可上传</span>
+              </div>
+            </section>
+
+            <section class="mockup-panel flow-panel">
+              <p class="mockup-label">Agent Flow</p>
+              <div class="flow-pill is-done">01 需求提炼</div>
+              <div class="flow-pill is-done">02 结构生成</div>
+              <div class="flow-pill is-live">03 文案润色</div>
+              <div class="flow-pill">04 结果输出</div>
+              <div class="mockup-terminal">
+                <p>&gt; Parsing project goals...</p>
+                <p>&gt; Building presentation outline...</p>
+                <p>&gt; Generating deliverables summary...</p>
+              </div>
+            </section>
+
+            <section class="mockup-panel output-panel">
+              <p class="mockup-label">Output</p>
+              <h3>成果摘要预览</h3>
+              <div class="result-preview">
+                <strong>Agent Builder Lab</strong>
+                <p>一个将模糊项目想法整理成答辩页面、成果文案和 GitHub 展示结构的 AI Agent 演示项目。</p>
+              </div>
+              <div class="result-tags">
+                <span>答辩页</span>
+                <span>README</span>
+                <span>提交文案</span>
+              </div>
+              <button class="mockup-action" type="button">Export Deliverables</button>
+            </section>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="demo" class="section-block demo-shell">
+      <div class="section-head">
+        <p class="eyebrow">Live Demo</p>
+        <h2>现场演示脚本</h2>
+      </div>
+      <div class="demo-grid">
+        <article class="demo-card">
+          <h3>答辩时可以这样讲</h3>
+          <ol class="defense-steps">
+            <li>先说明项目痛点：很多项目缺的不是内容，而是结构化成果表达。</li>
+            <li>再展示系统思路：Agent 先提炼需求，再生成结构化文案，最后输出交付结果。</li>
+            <li>然后打开成果生成面板，切换不同模板，展示它如何服务不同场景。</li>
+            <li>最后落到交付物：页面可展示，文案可复制，仓库可上传，形成完整闭环。</li>
+          </ol>
+        </article>
+        <article class="demo-card accent-card">
+          <h3>老师能直接看到什么</h3>
+          <ul class="check-list">
+            <li>项目目标和实际应用场景是否清晰</li>
+            <li>系统流程是否完整且可解释</li>
+            <li>输出结果是否具备展示与提交价值</li>
+            <li>页面是否已经接近真实交付物而非半成品</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="results" class="section-block results-shell">
+      <div class="section-head">
+        <p class="eyebrow">Results</p>
+        <h2>结果与交付成果</h2>
+      </div>
+      <div class="results-grid">
+        <article class="result-metric">
+          <strong>1 个</strong>
+          <span>最终答辩展示页</span>
+        </article>
+        <article class="result-metric">
+          <strong>3 套</strong>
+          <span>可切换成果模板</span>
+        </article>
+        <article class="result-metric">
+          <strong>5 层</strong>
+          <span>答辩可解释架构</span>
+        </article>
+        <article class="result-metric">
+          <strong>0 依赖</strong>
+          <span>纯静态部署</span>
+        </article>
+      </div>
+
+      <div class="deliverables-grid">
+        <article class="deliver-card">
+          <div class="section-head compact">
+            <p class="eyebrow">Deliverables</p>
+            <h2>可以直接交付的内容</h2>
+          </div>
+          <ul class="check-list">
+            <li>最终答辩展示页：适合课堂汇报、项目结项和公开演示</li>
+            <li>项目成果文案：可复制到报名表、作业系统或介绍材料中</li>
+            <li>GitHub 展示结构：可继续扩展为 README 和公开仓库首页</li>
+            <li>演示脚本：帮助答辩时按“问题-方案-结果”顺序讲述项目</li>
+          </ul>
+        </article>
+
+        <article class="deliver-card dark-card">
+          <div class="section-head compact">
+            <p class="eyebrow">GitHub Ready</p>
+            <h2>适合继续沉淀的仓库结构</h2>
+          </div>
+          <div class="repo-list">
+            <div class="repo-item"><code>README.md</code>：项目摘要、使用方式与亮点说明</div>
+            <div class="repo-item"><code>index.html</code>：最终展示首页</div>
+            <div class="repo-item"><code>styles.css</code>：答辩风格视觉与响应式布局</div>
+            <div class="repo-item"><code>script.js</code>：成果模板切换与复制交互</div>
+            <div class="repo-item">截图或录屏：作为作品集与课程提交补充材料</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block faq-shell">
+      <div class="section-head">
+        <p class="eyebrow">Defense QA</p>
+        <h2>答辩常见问答</h2>
+      </div>
+      <div class="faq-list">
+        <article class="faq-item is-open">
+          <button class="faq-question" type="button" data-faq>
+            <span>这个项目的创新点是什么？</span>
+            <span class="faq-symbol">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>创新点不在于单纯生成内容，而在于把 AI Agent 的思路放到“成果整理与展示”这个具体场景里，直接面向最终交付质量。</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" data-faq>
+            <span>为什么选择静态前端实现？</span>
+            <span class="faq-symbol">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>因为目标是快速展示与低门槛部署。静态页面足以完成答辩展示、结构表达和成果呈现，同时更容易上传到 GitHub 进行公开演示。</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" data-faq>
+            <span>这个页面的实际价值在哪里？</span>
+            <span class="faq-symbol">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>它把“项目最后怎么交出去”这个经常被忽略的环节做成了具体交付物，提升了项目被理解、被展示和被复用的效率。</p>
+          </div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button" data-faq>
+            <span>后续还能怎么扩展？</span>
+            <span class="faq-symbol">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>后续可以接入真实模型接口、支持表单输入、生成多语言 README，或者进一步扩展成一个自动化项目包装工具。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="generator" class="section-block generator-shell">
+      <div class="section-head">
+        <p class="eyebrow">Generated Copy</p>
+        <h2>成果生成面板</h2>
+      </div>
+
+      <div class="generator-toolbar">
+        <div class="template-switcher" role="tablist" aria-label="文案模板切换">
+          <button class="template-chip is-active" type="button" data-template="submission">提交版</button>
+          <button class="template-chip" type="button" data-template="portfolio">作品集版</button>
+          <button class="template-chip" type="button" data-template="github">GitHub 版</button>
+        </div>
+        <div class="toolbar-actions">
+          <button id="generateBtn" class="primary-btn" type="button">生成当前模板</button>
+          <button id="copyBtn" class="ghost-btn" type="button">复制内容</button>
+        </div>
+      </div>
+
+      <div class="output-card">
+        <div class="output-meta">
+          <span id="templateLabel">当前模板：提交版</span>
+          <span id="statusText">等待生成</span>
+        </div>
+        <pre id="outputText">点击“生成当前模板”后，这里会输出一段适合答辩展示、课程提交或 GitHub 说明使用的项目成果文案。</pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
